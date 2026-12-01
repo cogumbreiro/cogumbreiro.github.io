@@ -111,18 +111,18 @@ data:
   slides_from: f26-1
 - lecture: Loops and error monad
   video: https://echo360.org/public/media/9e1b9e62-ca4b-4079-984a-c6ddf4955eee
-  slides_from: f23
+  slides_from: f26-1
 
 - module: Abstraction
   lecture: Monadic error; Monadic continuations
   video: https://echo360.org/public/media/f8e3f0f1-60d6-440a-9682-45dc8f85a59b
-  slides_from: f23
+  slides_from: f26-1
 - lecture: Parameters; Generic methods
   video: https://echo360.org/public/media/c24dda83-8079-4df0-8976-9c9eb8a64e7e
-  slides_from: f23
+  slides_from: f26-1
 - lecture: Macros
   video: https://echo360.org/public/media/403c07fc-96d9-408f-95fe-d7a672555145
-  slides_from: f23
+  slides_from: f26-1
 
 - module: Object Oriented Programming
   lecture: LambdaJS
