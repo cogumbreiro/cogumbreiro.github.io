@@ -104,10 +104,10 @@ data:
   slides_from: f26-1
 - module: Object Oriented Programming
   lecture: LambdaJS
-  slides_from: f23
+  slides_from: f26-1
 - lecture: JavaScript method and class inheritance
   #video: https://echo360.org/public/media/3fc02e34-d393-4292-a481-be4caa56222b
-  slides_from: f23
+  slides_from: f26-1
 - lecture: Conclusion
   #video: https://echo360.org/public/media/cd5b4b04-f60d-4f59-b759-92a86a1f5624
   slides_from: f26-1
